@@ -1,8 +1,3 @@
-# hello
-## Welcome to
-### Engineering exploration
-![BeautyPlus_20200915192113045_save](https://user-images.githubusercontent.com/119949568/207262833-e5d979ad-9c41-4c10-8858-2f51411d627d.jpg)
-<img src="https://user-images.githubusercontent.com/119949568/207260514-2e193faa-50f0-4908-9166-cab44ae4e8df.jpg" height="110" width="80"/>
 |sl.no|Roll No|Name|Address|Hobby|Photo|
 |-----|-------|----|-------|-----|-----|
 |1|126|Mahediyadurrah|Kudchi|Movies|<img src="https://user-images.githubusercontent.com/119949568/207260514-2e193faa-50f0-4908-9166-cab44ae4e8df.jpg" height="110" width="80"/>
